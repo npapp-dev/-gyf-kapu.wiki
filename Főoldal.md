@@ -1,1 +1,0 @@
-Ügyfélkapu Wiki
